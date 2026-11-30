@@ -6,22 +6,14 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- Central ELIOR gold emblem -->
     <path
-        android:pathData="M54,17 L63,38 L84,47 L63,56 L54,77 L45,56 L24,47 L45,38 Z"
-        android:fillColor="#C9A45C"/>
+        android:pathData="M54,54m-24,0a24,24 0 1,0 48,0a24,24 0 1,0 -48,0"
+        android:strokeColor="#C9A45C"
+        android:strokeWidth="6"
+        android:fillColor="#00000000" />
 
-    <!-- Silver radial accents -->
     <path
-        android:pathData="M54,7 L54,14 M54,94 L54,101 M7,54 L14,54 M94,54 L101,54"
-        android:strokeColor="#C4C8CE"
-        android:strokeWidth="3"
-        android:strokeLineCap="round"/>
+        android:pathData="M54,54m-10,0a10,10 0 1,0 20,0a10,10 0 1,0 -20,0"
+        android:fillColor="#C9A45C" />
 
-    <!-- Inner gold detail -->
-    <circle xmlns:android="http://schemas.android.com/apk/res/android"
-        android:cx="54"
-        android:cy="47"
-        android:r="5"
-        android:fillColor="#F5F3EF"/>
 </vector>
