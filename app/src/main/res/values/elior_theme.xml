@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="elior_app_name">ELIOR</string>
+
+    <color name="elior_ink">#0F1115</color>
+    <color name="elior_red">#FF3B30</color>
+
+    <style name="Theme.Elior" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/elior_ink</item>
+        <item name="android:statusBarColor">@color/elior_ink</item>
+        <item name="android:navigationBarColor">@color/elior_ink</item>
+        <item name="android:windowSplashScreenBackground">@color/elior_ink</item>
+    </style>
+</resources>
