@@ -1,3 +1,4 @@
+
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:id="@+id/main"
@@ -5,104 +6,205 @@
     android:layout_height="match_parent"
     android:background="#0F1115">
 
-    <WebView
-        android:id="@+id/web"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:visibility="gone" />
-
+    <!-- CONNECTION / SETUP SCREEN -->
     <ScrollView
         android:id="@+id/setup"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:fillViewport="true">
+        android:background="#0F1115"
+        android:fillViewport="true"
+        android:scrollbars="none">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:gravity="center_vertical"
-            android:minHeight="480dp"
             android:orientation="vertical"
-            android:padding="28dp">
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:paddingTop="28dp"
+            android:paddingBottom="24dp">
 
+            <!-- BRAND HEADER -->
             <LinearLayout
-                android:layout_width="wrap_content"
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal">
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingBottom="42dp">
+
+                <View
+                    android:layout_width="4dp"
+                    android:layout_height="38dp"
+                    android:background="#C9A45C"/>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:paddingStart="13dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ELIOR"
+                        android:textColor="#F5F3EF"
+                        android:textSize="25sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.14"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="WIRELESS CAMERA SYSTEM"
+                        android:textColor="#858B96"
+                        android:textSize="9sp"
+                        android:letterSpacing="0.15"/>
+
+                </LinearLayout>
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:letterSpacing="0.22"
-                    android:text="ELIOR"
-                    android:textColor="#FFFFFF"
-                    android:textSize="44sp"
-                    android:textStyle="bold" />
+                    android:text="●  STANDBY"
+                    android:textColor="#C9A45C"
+                    android:textSize="10sp"
+                    android:textStyle="bold"/>
 
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginStart="8dp"
-                    android:text="●"
-                    android:textColor="#FF3B30"
-                    android:textSize="16sp" />
             </LinearLayout>
 
+            <!-- INTRODUCTION -->
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Camera"
-                android:textColor="#9AA3B2"
-                android:textSize="18sp" />
+                android:text="YOUR CAMERA. YOUR STAGE."
+                android:textColor="#C9A45C"
+                android:textSize="10sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.16"/>
 
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="28dp"
-                android:text="Connect this phone to ELIOR Studio on your PC. Both must be on the same wifi."
-                android:textColor="#C5CBD6"
-                android:textSize="15sp" />
-
-            <EditText
-                android:id="@+id/host"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:backgroundTint="#8F98A6"
-                android:hint="PC address, e.g. 192.168.1.20"
-                android:imeOptions="actionDone"
-                android:importantForAutofill="no"
-                android:inputType="textUri"
-                android:minHeight="52dp"
-                android:singleLine="true"
-                android:textColor="#FFFFFF"
-                android:textColorHint="#8F98A6" />
-
-            <Button
-                android:id="@+id/connect"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="14dp"
-                android:backgroundTint="#FFFFFF"
-                android:text="Connect"
-                android:textColor="#000000" />
-
-            <Button
-                android:id="@+id/find"
-                android:layout_width="match_parent"
-                android:layout_height="56dp"
-                android:layout_marginTop="10dp"
-                android:backgroundTint="#232831"
-                android:text="Find my PC automatically"
-                android:textColor="#FFFFFF" />
+                android:text="Ready for&#10;the spotlight."
+                android:textColor="#F5F3EF"
+                android:textSize="36sp"
+                android:textStyle="bold"
+                android:lineSpacingExtra="2dp"
+                android:paddingTop="12dp"/>
 
             <TextView
-                android:id="@+id/msg"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="16dp"
-                android:textColor="#FFA198"
-                android:textSize="14sp" />
+                android:text="Connect your phone to ELIOR Studio and turn it into a wireless camera for your live production."
+                android:textColor="#858B96"
+                android:textSize="14sp"
+                android:lineSpacingExtra="5dp"
+                android:paddingTop="14dp"
+                android:paddingBottom="32dp"/>
+
+            <!-- CONNECTION PANEL -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp"
+                android:background="#191C22">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="01  /  CONNECTION"
+                    android:textColor="#C9A45C"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.13"/>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Studio address"
+                    android:textColor="#F5F3EF"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:paddingTop="24dp"
+                    android:paddingBottom="10dp"/>
+
+                <EditText
+                    android:id="@+id/host"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:backgroundTint="#C9A45C"
+                    android:background="#252932"
+                    android:hint="Enter your PC IP address"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:textColor="#F5F3EF"
+                    android:textColorHint="#858B96"
+                    android:textSize="14sp"
+                    android:singleLine="true"
+                    android:inputType="textUri"
+                    android:imeOptions="actionDone"
+                    android:autofillHints="url"/>
+
+                <Button
+                    android:id="@+id/find"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:layout_marginTop="14dp"
+                    android:backgroundTint="#30343D"
+                    android:text="FIND STUDIO AUTOMATICALLY"
+                    android:textColor="#C4C8CE"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"/>
+
+                <Button
+                    android:id="@+id/connect"
+                    android:layout_width="match_parent"
+                    android:layout_height="56dp"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="#C9A45C"
+                    android:text="CONNECT TO STUDIO"
+                    android:textColor="#0F1115"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"/>
+
+                <TextView
+                    android:id="@+id/msg"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:paddingTop="18dp"
+                    android:text="Waiting for Studio connection"
+                    android:textColor="#858B96"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+
+            <!-- FOOTER -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:paddingTop="30dp"
+                android:paddingBottom="16dp"
+                android:text="ENGINEERED FOR LIVE PRODUCTION"
+                android:textColor="#666C77"
+                android:textSize="9sp"
+                android:letterSpacing="0.12"/>
+
         </LinearLayout>
+
     </ScrollView>
+
+    <!-- LIVE CAMERA WEBVIEW -->
+    <WebView
+        android:id="@+id/web"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="gone"
+        android:background="#000000"/>
+
 </FrameLayout>
