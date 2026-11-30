@@ -1,7 +1,6 @@
 
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
     <string name="elior_app_name">ELIOR</string>
 
     <!-- ELIOR Brand Palette -->
@@ -14,19 +13,14 @@
     <color name="elior_green">#36C98F</color>
     <color name="elior_red">#E05252</color>
 
-    <style name="Theme.Elior"
-        parent="Theme.AppCompat.NoActionBar">
-
+    <style name="Theme.Elior" parent="Theme.AppCompat.NoActionBar">
         <item name="android:windowBackground">@color/elior_ink</item>
         <item name="android:statusBarColor">@color/elior_ink</item>
         <item name="android:navigationBarColor">@color/elior_ink</item>
         <item name="android:windowSplashScreenBackground">@color/elior_ink</item>
         <item name="android:windowLightStatusBar">false</item>
         <item name="android:windowLightNavigationBar">false</item>
-
         <item name="colorAccent">@color/elior_gold</item>
         <item name="android:colorAccent">@color/elior_gold</item>
-
     </style>
-
 </resources>
